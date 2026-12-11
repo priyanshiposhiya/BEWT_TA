@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moused and Keyboard Events</title>
+</head>
+<body>
+    <div id="myDiv" style="width: 100px; height: 100px; background-color: lightblue; ">
+        Hover over me!
+    </div>
+    <input type="text" id="myInput" placeholder="Type something...">    
+
+    <script>
+        const myDiv = document.getElementById("myDiv");
+        const myInput = document.getElementById("myInput");
+
+        myDiv.addEventListener("mouseover", function() {
+            myDiv.style.backgroundColor = "lightgreen";
+        });
+
+        myDiv.addEventListener("mouseout", function() {
+            myDiv.style.backgroundColor = "lightblue";
+        });
+
+        myInput.addEventListener("keydown", function(event) {
+            console.log(`Key pressed: ${event.key}`);
+            console.log(event);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CallBack Function Demo</title>
+</head>
+<body>
+    <script>
+        function Sum(a,b,callback) {
+            let result = a+b;
+            callback(result);
+            console.log("hello");
+        }
+
+        function Display(result) {
+            document.write("Sum is : "+result);
+        }
+        Sum(5,10,Display);
+    </script>
+</body>
+</html>

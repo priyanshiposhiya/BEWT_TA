@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom Property Demo</title>
+</head>
+<body>
+    <h1 id="text" style="background-color: lightgray;">Dom Property Demo</h1>
+    <button onclick="change()">Change Text and Background Color</button>
+
+    <script>
+        function change() {
+            let textElement = document.getElementById("text");
+            textElement.style.backgroundColor = "lightblue";
+            textElement.innerText = "Text and Background Color Changed!";
+        }
+    </script>
+</body>
+</html>
