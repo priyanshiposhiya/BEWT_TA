@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filter and Find</title>
+</head>
+
+<body>
+    <script>
+
+        // Demonstration of filter() and find()
+
+        const numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+
+        // Using filter to get even numbers
+        const evenNumbers = numbers.filter((number) => {
+            return number % 2 === 0;
+        });
+
+        console.log("Even Numbers: ", evenNumbers); 
+
+        // Using find to get the first number greater than 5
+
+        const firstGreaterThanFive = numbers.find((number) => {
+            return number > 5;
+        });
+
+        console.log("First Number Greater Than Five: ", firstGreaterThanFive);
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Const Example</title>
+</head>
+<body>
+    <script>
+
+    // we can change property of const object bcz if we change property then its overwrite 
+    // we use const in object -> we can't redeclare student object -> const student = {} -> not allowed
+    //                        -> we can't reassign student object -> student = {} -> not allowed
+
+    const  student = {
+        name :"Priyanshi",
+        sem:6
+    }
+    
+    console.log("Before : ",student);
+    student.name = "abc";
+
+    console.log("After : ",student);
+    </script>
+</body>
+</html>

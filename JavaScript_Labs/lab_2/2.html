@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Functions for sum</title>
+</head>
+<body>
+    <script>
+        // 1. Arrow Function with No Parameter -> () empty 
+        // () => {}
+
+        // 2. Arrow Function with Single Parameter -> () optional
+        // x => {}
+
+        // 3. Arrow Function with Multiple Parameters -> () compulsory.
+        // (a,b) => {}
+
+        // 4. Arrow Function with Single Expression (Implicit Return) -> remove {} and return.
+        // (a, b) => a + b
+
+        // 5. Arrow Function with Multiple Statements (Explicit Return) → Use {} and return.
+        // (a, b) => {
+        // sum = a + b;
+        // mul = a * b;
+        // return sum + mul;
+        // }
+        
+        const sum = (a, b) => {
+            return a + b;
+        };
+        let result = sum(5, 10);
+        document.write("Sum is : " + result);
+    </script>
+</body>
+</html>

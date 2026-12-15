@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spread Operator</title>
+</head>
+<body>
+    <script>
+        let arr1 = [1, 2, 3, 4, 5];
+        let arr2 = [...arr1];
+        console.log("Array 2 before : "+arr2);
+        arr2.push(20);
+
+        console.log("Array 1 : "+arr1);
+        console.log("Array 2 after : "+arr2);
+
+        let arr3 = [1, 2, 3, 4, 5];
+        let arr4 = arr3;
+        console.log("Array 4 after : "+arr4);
+        arr4.push(6)
+        console.log("Array 3: " + arr3);
+        console.log("Array 4: " + arr4);
+    </script>
+</body>
+</html>
